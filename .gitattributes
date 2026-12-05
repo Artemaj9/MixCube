@@ -1,0 +1,8 @@
+*.swift  linguist-language=Swift  linguist-detectable
+*.metal  linguist-language=Metal  linguist-detectable
+
+MixCube/Mixbox/**    linguist-vendored
+
+*.pbxproj            linguist-generated
+*.xcworkspacedata    linguist-generated
+*.xcassets/**        linguist-generated
